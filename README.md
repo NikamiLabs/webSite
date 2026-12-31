@@ -1,6 +1,6 @@
 # NiKami Labs — Website
 
-Marketing / landing page for [NiKami Labs](https://nikamilabs.com) — an indie software studio building focused tools for traders, language learners, and card-game players.
+Marketing / landing page for [NiKami Labs](https://nikamilabs.com) — an indie software studio building focused tools for learners and card-game players.
 
 ## Products
 
@@ -8,7 +8,7 @@ Marketing / landing page for [NiKami Labs](https://nikamilabs.com) — an indie 
 |---------|--------|-------|-------------|
 | **BargBaz** | Live | Flutter · PWA · WebSocket | Persian card-game platform with online rooms, local network play, and solo practice |
 | **VocabTrove** | Live | Flutter · Next.js · Supabase | Language-learning app with tap-to-look-up, flashcards, and spaced repetition |
-| **Levera** | Beta | Python · FastAPI · Supabase | Margin trading simulator for Persian exchanges with live Wallex order books |
+| **Darsato** | Live | Flutter | School math practice with interactive exercises and offline treasure maps |
 
 ## Project Structure
 

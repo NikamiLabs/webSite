@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220"><g color="#FFFFFF"><polygon points="90,20 170,20 205,62 130,139 55,62" fill="#5FD4F4"/>
+<path d="M90 20H170L130 62Z" fill="#E3FAFF"/>
+<path d="M55 62H130V139Z" fill="#3BB8E0"/>
+<path d="M20 129 Q68 112 120 153 L120 202 Q70 166 20 177Z" fill="currentColor"/>
+<path d="M240 129 Q192 112 140 153 L140 202 Q190 166 240 177Z" fill="currentColor"/>
+<path d="M25 184 Q69 175 120 211 M235 184 Q191 175 140 211" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></g></svg>
